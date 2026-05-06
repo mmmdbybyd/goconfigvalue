@@ -17,7 +17,7 @@
 ## 安装
 
 ```bash
-go get github.com/yourusername/go-configvalue
+go get github.com/mmmdbybyd/goconfigvalue
 ```
 
 ## 使用示例
